@@ -342,6 +342,7 @@ img, svg {
    10. RESPONSIVE BREAKPOINTS (SM, MD, LG)
    ========================================================================== */
 @media (min-width: 640px) {
+  .sm\:col-span-2 { grid-column: span 2 / span 2; }
   .sm\:flex { display: flex; }
   .sm\:flex-row { flex-direction: row; }
   .sm\:items-start { align-items: flex-start; }
